@@ -10,3 +10,5 @@ __pycache__/
 *.log
 Real-ESRGAN_backup/
 realesrgan-ncnn-vulkan_backup/
+outputfile/
+inputfile/
