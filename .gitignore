@@ -12,3 +12,5 @@ Real-ESRGAN_backup/
 realesrgan-ncnn-vulkan_backup/
 outputfile/
 inputfile/
+venv_rbvsr/
+backups/
